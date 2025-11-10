@@ -1,0 +1,32 @@
+# Python / Django
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# SQLite database
+db.sqlite3
+*.sqlite3
+
+# Logs
+*.log
+
+# Media uploads (user uploaded files)
+media/
+
+# Environment variables
+.env
+.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor settings
+.vscode/
+.idea/
+
+# Migrations (optional — uncomment if you don’t want to track them)
+# */migrations/*.py
+# !*/migrations/__init__.py
